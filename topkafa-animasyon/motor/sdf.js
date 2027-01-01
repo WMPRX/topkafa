@@ -11,6 +11,7 @@ const S3 = {
 };
 // Yüzey ağı: f([x,y,z]) < 0 içerisi. Dönen: {p, n, i}
 function yuzeyAg(f, lo, hi, h, o = {}) {
+  h *= INCELIK;
   const N = [0, 1, 2].map(i => Math.ceil((hi[i] - lo[i]) / h) + 2), [nx, ny, nz] = N, D = new Float32Array(nx * ny * nz).fill(NaN), q = [0, 0, 0], B = 5, dg = B * h * .87, id = (x, y, z) => x + nx * (y + ny * z);
   for (let bz = 0; bz < nz; bz += B) for (let by = 0; by < ny; by += B) for (let bx = 0; bx < nx; bx += B) { q[0] = lo[0] + (bx + B / 2 - .5) * h; q[1] = lo[1] + (by + B / 2 - .5) * h; q[2] = lo[2] + (bz + B / 2 - .5) * h; const c = f(q), uz = Math.abs(c) > dg * (o.guven || 1.9); for (let z = bz; z < Math.min(nz, bz + B); z++) for (let y = by; y < Math.min(ny, by + B); y++) for (let x = bx; x < Math.min(nx, bx + B); x++) { if (uz) D[id(x, y, z)] = c; else { q[0] = lo[0] + x * h; q[1] = lo[1] + y * h; q[2] = lo[2] + z * h; D[id(x, y, z)] = f(q); } } }
   const P = [], I = [], vi = new Int32Array(nx * ny * nz).fill(-1);

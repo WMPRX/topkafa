@@ -3,13 +3,14 @@
 ```js
 window.FILM = {
   ad: 'kisa-ad', bitis: '11:son+2',              // saniye ya da çapa
-  kadro: { ben: 'A', usta: { tip:'insan', … } },
+  kadro: { ben: 'A', usta:'KAPTAN' },                 // hazır adlar ve yeni kişi: karakter.md
   esya:  { bardak(y) { … } },                     // elde ya da yerde gezen nesne; yerel sıfır = tutulan nokta
   setler:{ oda(y) { … return { hazirla(){…} }; } },
   planlar:[
     { on: 0, ad:'WS: …', set:'oda', ciz(S, u, t, p, L) { … } },   // u: plan içi sn, t: film sn, p: 0..1, L: plan süresi
     { on: '3:üç-.1', ad:'darbe', duz(c, u, t, p, L) { … } } ] };  // yalnız iki boyutlu, tuval 1920×1080, sıfır sol üst
 ```
+Bütün ölçüler her çözünürlükte 1920×1080 birimdir; gerçek boyu `render.mjs --kalite` belirler (film 1440, denetim kareleri 1080). 1080'in üstünde karakter örgüsü, yüz dokusu ve gölge haritası da incelir. Önizleme: `motor/oynatici.html?k=2` 4K.
 Çapa: `'id'`, `'id:kelime'`, `'id:kelime#2'`, `'id:65%'`, `'id:son'`, sonuna `±saniye`. Aynı değeri kodda `FILM.an('6:yıl')` verir. Dosyayı `(() => { … })()` içine al.
 
 ## Yapi (y)

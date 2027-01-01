@@ -2,6 +2,8 @@
 // Koordinatlar: merkez (0,0), x ±960, y ±540 (1920x1080).
 const INK = '#17132B';
 const W = 1920, H = 1080, TAU = Math.PI * 2;
+// Çıktı çözünürlüğü: sahneler hep 1920x1080 birimle yazılır, KAT piksel çarpanıdır (oynatici.html?k=2 → 3840x2160). KAT > 1 iken karakter örgüsü, yüz dokusu ve gölge haritası da incelir.
+const KAT = +(new URLSearchParams(location.search).get('k') || 1), FW = Math.round(W * KAT / 16) * 16, FH = Math.round(H * KAT / 4) * 4, INCELIK = +(new URLSearchParams(location.search).get('ince') || (KAT > 1 ? .75 : 1));
 const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
 const lerp = (a, b, t) => a + (b - a) * t;
 const seg = (t, a, b) => clamp((t - a) / (b - a));
@@ -123,5 +125,5 @@ function arka(c, kam, ad, blur, d, fn, o = {}) {
 }
 // Hareketli bulanık katman (ön plan nesneleri, kalabalık)
 let _tmp;
-function bulanik(c, px, fn) { _tmp ||= new OffscreenCanvas(W, H); const x = _tmp.getContext('2d'); x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, W, H); fn(x); c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.filter = `blur(${px}px)`; c.drawImage(_tmp, 0, 0); c.restore(); }
+function bulanik(c, px, fn) { _tmp ||= new OffscreenCanvas(W, H); const x = _tmp.getContext('2d'); x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, W, H); fn(x); c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.filter = `blur(${px * KAT}px)`; c.drawImage(_tmp, 0, 0); c.restore(); }
 const sarsinti = (t, t0, g = 34, sure = .35) => { const u = t - t0; if (u < 0 || u > sure) return [0, 0]; const a = g * (1 - u / sure) ** 2; return [Math.sin(u * 95) * a, Math.cos(u * 78) * a * .7]; };

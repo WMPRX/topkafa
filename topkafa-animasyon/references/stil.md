@@ -30,7 +30,7 @@ Renk bloğu ve kontur çizgi filmdir; yüzeyin ışığa tepkisi gerçektir. Met
 - **Su** mavi boya değildir: çevresini yansıtır, dalgada bozulur.
 
 ## Renk
-Bir perde = bir palet. İki komşu perde birbirine benzemez. Zemin 2–3 yakın ton; kahramanın sarısı ve beyaz kafası karede en doygun ve en açık leke olarak kalır.
+Bir perde = bir palet. İki komşu perde birbirine benzemez. Zemin 2–3 yakın ton; kahramanın yeşil tişörtü ve krem kafası karede en doygun ve en açık leke olarak kalır.
 
 | Ruh | Zemin / gölge | Işık | Vurgu |
 |---|---|---|---|

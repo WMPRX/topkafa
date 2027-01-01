@@ -1,13 +1,14 @@
 #!/usr/bin/env node
-// Kullanım: node render.mjs <ornek-klasörü> [--kareler 1.2,3.4,...] [--tablo | --plankare] [--sutun 5] [--plan] [--isci 3] [--planlar 3,7 | --devam] [--fps 30] [--cikti video.mp4]
+// Kullanım: node render.mjs <ornek-klasörü> [--kareler 1.2,3.4,...] [--tablo | --plankare] [--sutun 5] [--plan] [--isci 3] [--planlar 3,7 | --devam] [--fps 30] [--kalite 1440|1080|2160] [--cikti video.mp4]
+// --kalite: dikey çözünürlük. Filmde varsayılan 1440 (2560x1440), denetim karelerinde 1080.
 // Klasörde sahne.js (window.FILM) ve isteğe bağlı ses.json / ses.m4a bulunur. Çıktı: goruntu.mp4 (sessiz), ses varsa video.mp4.
 import { createRequire } from 'module'; import fs from 'fs'; import path from 'path'; import { spawn, spawnSync } from 'child_process'; import { fileURLToPath, pathToFileURL } from 'url';
 const req = createRequire(import.meta.url); let pw; try { pw = req('playwright'); } catch { pw = req('/opt/node22/lib/node_modules/playwright'); }
 const A = process.argv.slice(2), D = path.resolve(A[0]), al = (n, d) => { const i = A.indexOf('--' + n); return i < 0 ? d : A[i + 1]; };
-const fps = +al('fps', 30), M = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../motor'), out = path.resolve(al('dizin', path.join(D, '_render'))); fs.mkdirSync(out, { recursive: true });
+const fps = +al('fps', 30), deneme = ['--kareler', '--tablo', '--plankare', '--plan'].some(x => A.includes(x)), KAL = +al('kalite', deneme ? 1080 : 1440) / 1080, M = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../motor'), out = path.resolve(al('dizin', path.join(D, '_render'))); fs.mkdirSync(out, { recursive: true });
 const ses = fs.existsSync(path.join(D, 'ses.json')) ? JSON.parse(fs.readFileSync(path.join(D, 'ses.json'))) : null;
 const tarayici = () => pw.chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--allow-file-access-from-files'] }), br = await tarayici(), TB = [br];
-async function sayfa(b = br) { const p = await b.newPage(); p.on('console', m => { if (m.type() === 'error' || m.type() === 'warning') console.error(m.text().slice(0, 1500)); }); p.on('pageerror', e => { console.error('SAHNE HATASI', e.message); }); await p.goto(pathToFileURL(path.join(M, 'oynatici.html')).href); await p.addScriptTag({ path: path.join(D, 'sahne.js') }); p.sure = await p.evaluate(s => window.baslat(s), ses); return p; }
+async function sayfa(b = br) { const p = await b.newPage(); p.on('console', m => { if (m.type() === 'error' || m.type() === 'warning') console.error(m.text().slice(0, 1500)); }); p.on('pageerror', e => { console.error('SAHNE HATASI', e.message); }); await p.goto(pathToFileURL(path.join(M, 'oynatici.html')).href + '?k=' + KAL); await p.addScriptTag({ path: path.join(D, 'sahne.js') }); p.sure = await p.evaluate(s => window.baslat(s), ses); return p; }
 const ilk = await sayfa(), sure = ilk.sure, N = Math.round(sure * fps); console.log(`süre ${sure.toFixed(2)} sn, ${N} kare`);
 const planlar = await ilk.evaluate(() => window.FILM.planlar.map((p, i) => [i + 1, +p.bas.toFixed(2), +p.bit.toFixed(2), p.ad || '']));
 if (A.includes('--plan')) { console.log(planlar.map(x => x.join('\t')).join('\n')); await br.close(); process.exit(0); }

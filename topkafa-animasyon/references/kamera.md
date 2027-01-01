@@ -1,6 +1,6 @@
 # Kamera ve plan kitaplığı
 
-Birim metre; x sağ, y yukarı, z izleyiciye doğru. Kahraman 1,57 m, kafa merkezi y≈1,33, göz 1,35, bel 0,85. `r` = eğiklik (derece). `p` planın 0→1 ilerleyişi. Kamera **hep hafifçe yaşar**: plan boyunca 5–15 cm yaklaşma ya da kayma.
+Birim metre; x sağ, y yukarı, z izleyiciye doğru. Kahramanlar saçsız 1,54 m, kafa merkezi y≈1,36, omuz 1,05, bel 0,8; yetişkin yan kadronun başı 15–20 cm daha yukarıdadır (`karakter.md` tablosu). `r` = eğiklik (derece). `p` planın 0→1 ilerleyişi. Kamera **hep hafifçe yaşar**: plan boyunca 5–15 cm yaklaşma ya da kayma.
 
 | Plan | `S.kam` | Not |
 |---|---|---|
@@ -8,7 +8,7 @@ Birim metre; x sağ, y yukarı, z izleyiciye doğru. Kahraman 1,57 m, kafa merke
 | Alçak genel (WS) | `g:[.7,.42,3.6-p*.5], h:[-.1,1.5,-3], fov:60, r:-4` | ufuk alçak, mekân yükselir |
 | Bel (MS) | `g:[.4,1.1,2.2-p*.15], h:[.1,1.1,0], fov:52, r:3` | iki kişi yan yana |
 | Göğüs (MCU) | `g:[.42,1.22,1.55-p*.16], h:[.12,1.18,0], fov:48, r:3` | ifadesiz bakışlar |
-| Yüz (CU) | `g:[-.12,1.17,1.15-p*.08], h:[0,1.27,0], fov:46, r:-4` | yarı ışık |
+| Yüz (CU) | `g:[-.12,1.24,1.15-p*.08], h:[0,1.33,0], fov:46, r:-4` | yarı ışık |
 | Alttan yüz | `g:[.3,.82,.92], h:[0,1.3,-.2], fov:56, r:-6` | çöküş, hayret |
 | El/nesne (ECU) | nesneye 25–60 cm, `fov:38–44, r:±8` | ön plan bulanık |
 | Omuz üstü (OTS) | `g:[-.5,1.45,1.6], h:[.4,1.4,-3], fov:50` | kocaman ense karenin %30–40'ı |

@@ -5,9 +5,9 @@
 @font-face{font-family:ElYazi;src:url(font/patrick-hand-latin-400-normal.woff2);unicode-range:U+0000-00FF,U+0131,U+2000-206F}
 body{margin:0;background:#111;color:#ddd;font:14px sans-serif}canvas{width:100%;display:block}</style>
 <canvas id="t" width="1920" height="1080"></canvas>
-<script src="three.min.js"></script><script src="cekirdek.js"></script><script src="yuzey.js"></script><script src="cel.js"></script><script src="sdf.js"></script><script src="iskelet.js"></script><script src="govde3.js"></script><script src="kafa3.js"></script><script src="efekt.js"></script><script src="sahne3.js"></script><script src="mekan.js"></script><script src="sahne.js"></script>
+<script src="three.min.js"></script><script src="cekirdek.js"></script><script src="yuzey.js"></script><script src="cel.js"></script><script src="sdf.js"></script><script src="iskelet.js"></script><script src="govde3.js"></script><script src="kafa3.js"></script><script src="uctel.js"></script><script src="kadro.js"></script><script src="efekt.js"></script><script src="sahne3.js"></script><script src="mekan.js"></script><script src="sahne.js"></script>
 <script>
-const _c = document.getElementById('t').getContext('2d'); let _hazir;
+const _t = document.getElementById('t'); _t.width = FW; _t.height = FH; const _c = _t.getContext('2d'); let _hazir; { const s0 = _c.setTransform.bind(_c), kx = FW / W, ky = FH / H; _c.setTransform = (a, b, c, d, e, f) => s0(a * kx, b * ky, c * kx, d * ky, e * kx, f * ky); _c.imageSmoothingQuality = 'high'; }
 // Sahne dosyası window.FILM = {ad, planlar:[...]} tanımlar; ses.json varsa planlar kelimelere bağlanır.
 window.baslat = async (ses) => { await document.fonts.load('800 40px Tabela', 'Aş'); await document.fonts.load('40px ElYazi', 'Aş'); await document.fonts.ready; kur(window.FILM, ses); _hazir = 1; return window.FILM.sure; };
 window.kare = t => { cizKare(_c, window.FILM, t); };
