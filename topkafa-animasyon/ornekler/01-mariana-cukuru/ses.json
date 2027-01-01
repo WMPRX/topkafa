@@ -1,0 +1,513 @@
+{
+ "satirlar": [
+  {
+   "id": "1",
+   "kim": "anlatici",
+   "metin": "On bir bin metre derindesin. Ve cam, çatladı.",
+   "bas": 0.25,
+   "bit": 4.01,
+   "kelimeler": [
+    [
+     "On",
+     0.25,
+     0.49
+    ],
+    [
+     "bir",
+     0.57,
+     0.65
+    ],
+    [
+     "bin",
+     0.73,
+     0.89
+    ],
+    [
+     "metre",
+     0.97,
+     1.21
+    ],
+    [
+     "derindesin.",
+     1.29,
+     2.33
+    ],
+    [
+     "Ve",
+     2.41,
+     2.49
+    ],
+    [
+     "cam,",
+     2.57,
+     3.05
+    ],
+    [
+     "çatladı.",
+     3.21,
+     4.01
+    ]
+   ]
+  },
+  {
+   "id": "2",
+   "kim": "anlatici",
+   "metin": "Dört saat önce, hiç korkmuyordun.",
+   "bas": 4.58,
+   "bit": 7.3,
+   "kelimeler": [
+    [
+     "Dört",
+     4.58,
+     4.82
+    ],
+    [
+     "saat",
+     4.98,
+     5.22
+    ],
+    [
+     "önce,",
+     5.3,
+     5.86
+    ],
+    [
+     "hiç",
+     6.02,
+     6.26
+    ],
+    [
+     "korkmuyordun.",
+     6.34,
+     7.3
+    ]
+   ]
+  },
+  {
+   "id": "3",
+   "kim": "anlatici",
+   "metin": "Güneş, bin metrede senden vazgeçti.",
+   "bas": 7.62,
+   "bit": 10.66,
+   "kelimeler": [
+    [
+     "Güneş,",
+     7.62,
+     8.5
+    ],
+    [
+     "bin",
+     8.62,
+     8.74
+    ],
+    [
+     "metrede",
+     8.86,
+     9.22
+    ],
+    [
+     "senden",
+     9.3,
+     9.7
+    ],
+    [
+     "vazgeçti.",
+     9.74,
+     10.66
+    ]
+   ]
+  },
+  {
+   "id": "4",
+   "kim": "anlatici",
+   "metin": "Şu an tırnağının üstüne, bir ton su basıyor.",
+   "bas": 10.98,
+   "bit": 14.34,
+   "kelimeler": [
+    [
+     "Şu",
+     10.98,
+     11.18
+    ],
+    [
+     "an",
+     11.22,
+     11.38
+    ],
+    [
+     "tırnağının",
+     11.46,
+     12.02
+    ],
+    [
+     "üstüne,",
+     12.18,
+     12.66
+    ],
+    [
+     "bir",
+     12.82,
+     12.98
+    ],
+    [
+     "ton",
+     13.14,
+     13.38
+    ],
+    [
+     "su",
+     13.46,
+     13.54
+    ],
+    [
+     "basıyor.",
+     13.62,
+     14.34
+    ]
+   ]
+  },
+  {
+   "id": "5",
+   "kim": "anlatici",
+   "metin": "Köpük bir bardağı buraya indirsen, yüksük kadar kalır.",
+   "bas": 14.66,
+   "bit": 18.42,
+   "kelimeler": [
+    [
+     "Köpük",
+     14.66,
+     14.98
+    ],
+    [
+     "bir",
+     15.06,
+     15.14
+    ],
+    [
+     "bardağı",
+     15.22,
+     15.62
+    ],
+    [
+     "buraya",
+     15.7,
+     16.02
+    ],
+    [
+     "indirsen,",
+     16.14,
+     16.9
+    ],
+    [
+     "yüksük",
+     16.98,
+     17.3
+    ],
+    [
+     "kadar",
+     17.38,
+     17.7
+    ],
+    [
+     "kalır.",
+     17.78,
+     18.42
+    ]
+   ]
+  },
+  {
+   "id": "6",
+   "kim": "anlatici",
+   "metin": "Sonra, biri cama vuruyor. Dışarıdan.",
+   "bas": 19.04,
+   "bit": 22.24,
+   "kelimeler": [
+    [
+     "Sonra,",
+     19.04,
+     19.72
+    ],
+    [
+     "biri",
+     19.92,
+     20.16
+    ],
+    [
+     "cama",
+     20.24,
+     20.48
+    ],
+    [
+     "vuruyor.",
+     20.52,
+     21.16
+    ],
+    [
+     "Dışarıdan.",
+     21.36,
+     22.24
+    ]
+   ]
+  },
+  {
+   "id": "7",
+   "kim": "anlatici",
+   "metin": "Bu bir amfipod. Serçe parmağın kadar.",
+   "bas": 22.76,
+   "bit": 25.88,
+   "kelimeler": [
+    [
+     "Bu",
+     22.76,
+     23.0
+    ],
+    [
+     "bir",
+     23.08,
+     23.32
+    ],
+    [
+     "amfipod.",
+     23.4,
+     24.24
+    ],
+    [
+     "Serçe",
+     24.44,
+     24.76
+    ],
+    [
+     "parmağın",
+     24.84,
+     25.24
+    ],
+    [
+     "kadar.",
+     25.32,
+     25.88
+    ]
+   ]
+  },
+  {
+   "id": "8",
+   "kim": "anlatici",
+   "metin": "Seni, dokuz santim titanyum zor koruyor. Onu, hiçbir şey korumuyor.",
+   "bas": 26.2,
+   "bit": 31.8,
+   "kelimeler": [
+    [
+     "Seni,",
+     26.2,
+     26.76
+    ],
+    [
+     "dokuz",
+     26.92,
+     27.16
+    ],
+    [
+     "santim",
+     27.24,
+     27.56
+    ],
+    [
+     "titanyum",
+     27.64,
+     28.28
+    ],
+    [
+     "zor",
+     28.36,
+     28.52
+    ],
+    [
+     "koruyor.",
+     28.6,
+     29.16
+    ],
+    [
+     "Onu,",
+     29.56,
+     30.08
+    ],
+    [
+     "hiçbir",
+     30.28,
+     30.68
+    ],
+    [
+     "şey",
+     30.72,
+     30.84
+    ],
+    [
+     "korumuyor.",
+     30.92,
+     31.8
+    ]
+   ]
+  },
+  {
+   "id": "9",
+   "kim": "anlatici",
+   "metin": "Çünkü içinde ezilecek hava yok. Basınçla savaşmıyor. Onu, içeri almış.",
+   "bas": 32.12,
+   "bit": 38.2,
+   "kelimeler": [
+    [
+     "Çünkü",
+     32.12,
+     32.52
+    ],
+    [
+     "içinde",
+     32.68,
+     33.08
+    ],
+    [
+     "ezilecek",
+     33.16,
+     33.72
+    ],
+    [
+     "hava",
+     33.8,
+     33.96
+    ],
+    [
+     "yok.",
+     34.04,
+     34.36
+    ],
+    [
+     "Basınçla",
+     34.76,
+     35.24
+    ],
+    [
+     "savaşmıyor.",
+     35.32,
+     36.24
+    ],
+    [
+     "Onu,",
+     36.44,
+     36.88
+    ],
+    [
+     "içeri",
+     37.0,
+     37.4
+    ],
+    [
+     "almış.",
+     37.48,
+     38.2
+    ]
+   ]
+  },
+  {
+   "id": "10",
+   "kim": "anlatici",
+   "metin": "El sallıyorsun. Ve on bir bin metrede, ilk defa yalnız değilsin.",
+   "bas": 38.72,
+   "bit": 43.92,
+   "kelimeler": [
+    [
+     "El",
+     38.72,
+     38.96
+    ],
+    [
+     "sallıyorsun.",
+     39.0,
+     40.08
+    ],
+    [
+     "Ve",
+     40.16,
+     40.32
+    ],
+    [
+     "on",
+     40.56,
+     40.64
+    ],
+    [
+     "bir",
+     40.72,
+     40.88
+    ],
+    [
+     "bin",
+     40.96,
+     41.04
+    ],
+    [
+     "metrede,",
+     41.12,
+     42.0
+    ],
+    [
+     "ilk",
+     42.08,
+     42.24
+    ],
+    [
+     "defa",
+     42.32,
+     42.64
+    ],
+    [
+     "yalnız",
+     42.72,
+     43.04
+    ],
+    [
+     "değilsin.",
+     43.12,
+     43.92
+    ]
+   ]
+  },
+  {
+   "id": "11",
+   "kim": "anlatici",
+   "metin": "Peki ya çatlak? O... çay bardağındı.",
+   "bas": 44.59,
+   "bit": 48.35,
+   "kelimeler": [
+    [
+     "Peki",
+     44.59,
+     44.91
+    ],
+    [
+     "ya",
+     44.99,
+     45.07
+    ],
+    [
+     "çatlak?",
+     45.15,
+     45.99
+    ],
+    [
+     "O...",
+     46.27,
+     47.07
+    ],
+    [
+     "çay",
+     47.11,
+     47.31
+    ],
+    [
+     "bardağındı.",
+     47.39,
+     48.35
+    ]
+   ]
+  }
+ ]
+}

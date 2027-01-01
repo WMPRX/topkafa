@@ -1,0 +1,10 @@
+{
+ "baslik": "Şablon",
+ "dil": "tr",
+ "model": "eleven_v4",
+ "sesler": { "anlatici": { "id": "7VqWGAWwo2HMrylfKrcm", "ad": "Fatih Yıldırım" } },
+ "satirlar": [
+  { "id": "1", "metin": "Bir odadasın. Ve kapı, kendi kendine açıldı." },
+  { "id": "2", "metin": "Kimse yok. Sadece, masanın üstünde bir bardak." }
+ ]
+}

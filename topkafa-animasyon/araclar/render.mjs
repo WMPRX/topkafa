@@ -1,0 +1,28 @@
+#!/usr/bin/env node
+// Kullanım: node render.mjs <ornek-klasörü> [--kareler 1.2,3.4,...] [--tablo | --plankare] [--sutun 5] [--plan] [--isci 3] [--planlar 3,7 | --devam] [--fps 30] [--cikti video.mp4]
+// Klasörde sahne.js (window.FILM) ve isteğe bağlı ses.json / ses.m4a bulunur. Çıktı: goruntu.mp4 (sessiz), ses varsa video.mp4.
+import { createRequire } from 'module'; import fs from 'fs'; import path from 'path'; import { spawn, spawnSync } from 'child_process'; import { fileURLToPath, pathToFileURL } from 'url';
+const req = createRequire(import.meta.url); let pw; try { pw = req('playwright'); } catch { pw = req('/opt/node22/lib/node_modules/playwright'); }
+const A = process.argv.slice(2), D = path.resolve(A[0]), al = (n, d) => { const i = A.indexOf('--' + n); return i < 0 ? d : A[i + 1]; };
+const fps = +al('fps', 30), M = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../motor'), out = path.resolve(al('dizin', path.join(D, '_render'))); fs.mkdirSync(out, { recursive: true });
+const ses = fs.existsSync(path.join(D, 'ses.json')) ? JSON.parse(fs.readFileSync(path.join(D, 'ses.json'))) : null;
+const tarayici = () => pw.chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--allow-file-access-from-files'] }), br = await tarayici(), TB = [br];
+async function sayfa(b = br) { const p = await b.newPage(); p.on('console', m => { if (m.type() === 'error' || m.type() === 'warning') console.error(m.text().slice(0, 1500)); }); p.on('pageerror', e => { console.error('SAHNE HATASI', e.message); }); await p.goto(pathToFileURL(path.join(M, 'oynatici.html')).href); await p.addScriptTag({ path: path.join(D, 'sahne.js') }); p.sure = await p.evaluate(s => window.baslat(s), ses); return p; }
+const ilk = await sayfa(), sure = ilk.sure, N = Math.round(sure * fps); console.log(`süre ${sure.toFixed(2)} sn, ${N} kare`);
+const planlar = await ilk.evaluate(() => window.FILM.planlar.map((p, i) => [i + 1, +p.bas.toFixed(2), +p.bit.toFixed(2), p.ad || '']));
+if (A.includes('--plan')) { console.log(planlar.map(x => x.join('\t')).join('\n')); await br.close(); process.exit(0); }
+const yaz = async (p, t, f) => fs.writeFileSync(f, Buffer.from(await p.evaluate(t => window.jpeg(t, .92), t), 'base64'));
+if (A.includes('--kareler') || A.includes('--tablo') || A.includes('--plankare')) {
+  const T = A.includes('--kareler') ? al('kareler').split(',').map(Number) : A.includes('--plankare') ? planlar.map(x => lerp(x[1], x[2], .6)) : planlar.flatMap(x => [x[1] + .05, lerp(x[1], x[2], .55), x[2] - .05]); function lerp(a, b, t) { return a + (b - a) * t; }
+  let i = 0; for (const t of T) await yaz(ilk, t, path.join(out, `k_${String(i++).padStart(3, '0')}.jpg`)); console.log(T.map(x => x.toFixed(2)).join(' ')); await br.close(); const st = +al('sutun', 5); spawnSync('ffmpeg', ['-y', '-loglevel', 'error', '-start_number', '0', '-i', path.join(out, 'k_%03d.jpg'), '-frames:v', '1', '-vf', `trim=end_frame=${T.length},scale=640:-1,tile=${st}x${Math.ceil(T.length / st)}`, '-update', '1', '-q:v', '3', path.join(out, 'pafta.jpg')], { stdio: ['ignore', 'inherit', 'inherit'] }); console.log(path.join(out, 'pafta.jpg')); process.exit(0);
+}
+// Her işçi ayrı tarayıcıdır (tek tarayıcıda bütün sayfalar tek GPU sürecini paylaşır). Plan plan işlenir: her plan ayrı parça. --planlar 3,7 yalnız o planları yeniler, gerisi eski parçalardan gelir.
+const isci = +al('isci', 3), t0 = Date.now(), sec = al('planlar'), pd = path.join(out, 'plan'); fs.mkdirSync(pd, { recursive: true });
+const is = planlar.map(([n, b], i) => ({ n, a: i ? Math.ceil(b * fps - 1e-6) : 0, b: i + 1 < planlar.length ? Math.ceil(planlar[i + 1][1] * fps - 1e-6) : N, f: path.join(pd, `${String(n).padStart(2, '0')}.mp4`) })).filter(x => x.b > x.a);
+const kuyruk = is.filter(x => !fs.existsSync(x.f) || (sec ? sec.split(',').map(Number).includes(x.n) : !A.includes('--devam')));
+await Promise.all([...Array(Math.min(isci, kuyruk.length || 1)).keys()].map(async i => { let p = ilk; if (i) { const b = await tarayici(); TB.push(b); p = await sayfa(b); } for (let x; (x = kuyruk.shift());) { const gec = x.f.replace('.mp4', '.gecici.mp4'), ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-c:v', 'mjpeg', '-r', fps, '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', al('crf', '20'), '-threads', '1', '-vf', 'scale=in_range=full:out_range=tv,format=yuv420p', '-bf', '2', '-video_track_timescale', '15360', gec], { stdio: ['pipe', 'inherit', 'inherit'] }), bit = new Promise(r => ff.on('close', r));
+  for (let f = x.a; f < x.b; f++) { const buf = Buffer.from(await p.evaluate(t => window.jpeg(t), f / fps), 'base64'); if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r)); } ff.stdin.end(); if (await bit) throw new Error('ffmpeg plan ' + x.n); fs.renameSync(gec, x.f); console.log(`plan ${x.n} (${x.b - x.a} kare) ${((Date.now() - t0) / 1000).toFixed(0)} sn`); } }));
+await Promise.all(TB.map(b => b.close())); fs.writeFileSync(path.join(out, 'l.txt'), is.map(x => `file '${x.f}'`).join('\n'));
+const g = path.join(out, 'goruntu.mp4'), sf = path.join(D, 'ses.m4a'), v = al('cikti', path.join(D, 'video.mp4')); spawnSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', path.join(out, 'l.txt'), '-c', 'copy', g], { stdio: ['ignore', 'inherit', 'inherit'] });
+if (fs.existsSync(sf)) spawnSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', g, '-i', sf, '-map', '0:v', '-map', '1:a', '-c', 'copy', '-shortest', '-movflags', '+faststart', v], { stdio: ['ignore', 'inherit', 'inherit'] }); else fs.copyFileSync(g, v);
+console.log(`bitti ${v} (${((Date.now() - t0) / 1000).toFixed(0)} sn)`);

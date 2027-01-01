@@ -1,0 +1,6 @@
+{
+ "sure": 8.5,
+ "muzik": { "kok": 38, "tempo": 80, "bolumler": [[0, "gerilim", 0.9], ["2", "merak", 0.9]] },
+ "ortam": [[0, 8.5, "ugultu", -22]],
+ "efekt": [[0, "alt", -8], ["1:kapı", "kapak", -6], ["2:bardak", "can", -14]]
+}

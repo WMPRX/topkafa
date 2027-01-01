@@ -1,0 +1,69 @@
+{
+ "baslik": "Kırk birinci kat",
+ "dil": "tr",
+ "model": "eleven_v4",
+ "sesler": {
+  "anlatici": {
+   "id": "7VqWGAWwo2HMrylfKrcm",
+   "ad": "Fatih Yıldırım"
+  },
+  "cocuk": {
+   "id": "oPC5I9GKjMReiaM29gjY",
+   "ad": "Gökçe Deniz"
+  }
+ },
+ "satirlar": [
+  {
+   "id": "1",
+   "metin": "Kırk birinci kattasın. Asansörde. Ve ışıklar söndü."
+  },
+  {
+   "id": "2",
+   "metin": "Yalnız sen değil. Bütün şehir."
+  },
+  {
+   "id": "3",
+   "metin": "Düşer miyiz?",
+   "kim": "cocuk"
+  },
+  {
+   "id": "4",
+   "metin": "Bilmiyorsun. Ama elini tutuyorsun."
+  },
+  {
+   "id": "5",
+   "metin": "Aslında, seni tek halat tutmuyor. Altı tane var. Ve biri bile tek başına yeter.",
+   "tohum": 103
+  },
+  {
+   "id": "6",
+   "metin": "Hepsi kopsa, frenler rayı ısırır. Bir adam bunu, halatını herkesin önünde kestirerek kanıtladı. Yıl, bin sekiz yüz elli dört."
+  },
+  {
+   "id": "7",
+   "metin": "Kapağı açıyorsunuz. Ve yukarıda, bu şehrin unuttuğu, bir şey var.",
+   "once": 0.2,
+   "sonra": 0.44,
+   "tohum": 101
+  },
+  {
+   "id": "8",
+   "metin": "Samanyolu.",
+   "sonra": 0.7
+  },
+  {
+   "id": "9",
+   "metin": "Los Angeles karardığında, insanlar gözlemevini aramıştı. Gökte, garip bir bulut var diye."
+  },
+  {
+   "id": "10",
+   "metin": "Bir saat sonra, elektrik geldi. Kimse sevinmedi.",
+   "once": 0.3
+  },
+  {
+   "id": "11",
+   "metin": "Sen olsan, o düğmeye basar mıydın?",
+   "once": 0.3
+  }
+ ]
+}

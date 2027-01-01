@@ -1,0 +1,453 @@
+{
+ "satirlar": [
+  {
+   "id": "1",
+   "kim": "anlatici",
+   "metin": "Bir damarın içindesin. Ve o şey, seni yemeye geliyor.",
+   "bas": 0.25,
+   "bit": 4.81,
+   "kelimeler": [
+    [
+     "Bir",
+     0.25,
+     0.49
+    ],
+    [
+     "damarın",
+     0.57,
+     0.97
+    ],
+    [
+     "içindesin.",
+     1.01,
+     2.01
+    ],
+    [
+     "Ve",
+     2.13,
+     2.25
+    ],
+    [
+     "o",
+     2.33,
+     2.41
+    ],
+    [
+     "şey,",
+     2.49,
+     3.13
+    ],
+    [
+     "seni",
+     3.21,
+     3.53
+    ],
+    [
+     "yemeye",
+     3.61,
+     4.01
+    ],
+    [
+     "geliyor.",
+     4.05,
+     4.81
+    ]
+   ]
+  },
+  {
+   "id": "2",
+   "kim": "anlatici",
+   "metin": "Her şey, bir kıymıkla başladı.",
+   "bas": 5.43,
+   "bit": 7.83,
+   "kelimeler": [
+    [
+     "Her",
+     5.43,
+     5.67
+    ],
+    [
+     "şey,",
+     5.75,
+     6.15
+    ],
+    [
+     "bir",
+     6.31,
+     6.47
+    ],
+    [
+     "kıymıkla",
+     6.55,
+     7.03
+    ],
+    [
+     "başladı.",
+     7.11,
+     7.83
+    ]
+   ]
+  },
+  {
+   "id": "3",
+   "kim": "anlatici",
+   "metin": "Kanın, bütün vücudunu bir dakikada dolaşır. Sen, saniyeler önce bindin.",
+   "bas": 8.15,
+   "bit": 13.67,
+   "kelimeler": [
+    [
+     "Kanın,",
+     8.15,
+     8.71
+    ],
+    [
+     "bütün",
+     8.763,
+     9.03
+    ],
+    [
+     "vücudunu",
+     9.11,
+     9.59
+    ],
+    [
+     "bir",
+     9.75,
+     9.83
+    ],
+    [
+     "dakikada",
+     9.99,
+     10.47
+    ],
+    [
+     "dolaşır.",
+     10.55,
+     11.27
+    ],
+    [
+     "Sen,",
+     11.51,
+     11.83
+    ],
+    [
+     "saniyeler",
+     12.07,
+     12.63
+    ],
+    [
+     "önce",
+     12.71,
+     12.95
+    ],
+    [
+     "bindin.",
+     13.07,
+     13.67
+    ]
+   ]
+  },
+  {
+   "id": "4",
+   "kim": "anlatici",
+   "metin": "Bu bir alyuvar. Çekirdeğini attı. Oksijene daha çok yer açmak için.",
+   "bas": 13.99,
+   "bit": 19.11,
+   "kelimeler": [
+    [
+     "Bu",
+     13.99,
+     14.15
+    ],
+    [
+     "bir",
+     14.27,
+     14.39
+    ],
+    [
+     "alyuvar.",
+     14.47,
+     15.11
+    ],
+    [
+     "Çekirdeğini",
+     15.51,
+     16.07
+    ],
+    [
+     "attı.",
+     16.15,
+     16.87
+    ],
+    [
+     "Oksijene",
+     16.95,
+     17.51
+    ],
+    [
+     "daha",
+     17.55,
+     17.75
+    ],
+    [
+     "çok",
+     17.83,
+     17.99
+    ],
+    [
+     "yer",
+     18.07,
+     18.15
+    ],
+    [
+     "açmak",
+     18.19,
+     18.47
+    ],
+    [
+     "için.",
+     18.55,
+     19.11
+    ]
+   ]
+  },
+  {
+   "id": "5",
+   "kim": "anlatici",
+   "metin": "Sonra, duvar titriyor. Akyuvar.",
+   "bas": 19.95,
+   "bit": 23.15,
+   "kelimeler": [
+    [
+     "Sonra,",
+     19.95,
+     20.51
+    ],
+    [
+     "duvar",
+     20.83,
+     21.15
+    ],
+    [
+     "titriyor.",
+     21.23,
+     22.03
+    ],
+    [
+     "Akyuvar.",
+     22.27,
+     23.15
+    ]
+   ]
+  },
+  {
+   "id": "6",
+   "kim": "anlatici",
+   "metin": "Gözü yok. Seni görmüyor. Kokluyor.",
+   "bas": 23.47,
+   "bit": 26.99,
+   "kelimeler": [
+    [
+     "Gözü",
+     23.47,
+     23.87
+    ],
+    [
+     "yok.",
+     23.91,
+     24.47
+    ],
+    [
+     "Seni",
+     24.67,
+     24.91
+    ],
+    [
+     "görmüyor.",
+     24.99,
+     25.79
+    ],
+    [
+     "Kokluyor.",
+     26.03,
+     26.99
+    ]
+   ]
+  },
+  {
+   "id": "7",
+   "kim": "anlatici",
+   "metin": "Ve kokladığı şey... senin elinde.",
+   "bas": 27.31,
+   "bit": 30.27,
+   "kelimeler": [
+    [
+     "Ve",
+     27.31,
+     27.55
+    ],
+    [
+     "kokladığı",
+     27.63,
+     28.19
+    ],
+    [
+     "şey...",
+     28.27,
+     29.15
+    ],
+    [
+     "senin",
+     29.23,
+     29.47
+    ],
+    [
+     "elinde.",
+     29.55,
+     30.27
+    ]
+   ]
+  },
+  {
+   "id": "8",
+   "kim": "anlatici",
+   "metin": "Fırlatıyorsun!",
+   "bas": 30.59,
+   "bit": 31.71,
+   "kelimeler": [
+    [
+     "Fırlatıyorsun!",
+     30.59,
+     31.71
+    ]
+   ]
+  },
+  {
+   "id": "9",
+   "kim": "anlatici",
+   "metin": "Onu yutuyor. Tek lokmada. Sonra, ölüyor.",
+   "bas": 32.28,
+   "bit": 36.68,
+   "kelimeler": [
+    [
+     "Onu",
+     32.28,
+     32.56
+    ],
+    [
+     "yutuyor.",
+     32.6,
+     33.36
+    ],
+    [
+     "Tek",
+     33.56,
+     33.8
+    ],
+    [
+     "lokmada.",
+     33.88,
+     34.64
+    ],
+    [
+     "Sonra,",
+     34.92,
+     35.64
+    ],
+    [
+     "ölüyor.",
+     35.88,
+     36.68
+    ]
+   ]
+  },
+  {
+   "id": "10",
+   "kim": "anlatici",
+   "metin": "Hani parmağındaki o sarı iltihap var ya? İşte o.",
+   "bas": 37.4,
+   "bit": 41.16,
+   "kelimeler": [
+    [
+     "Hani",
+     37.4,
+     37.64
+    ],
+    [
+     "parmağındaki",
+     37.8,
+     38.52
+    ],
+    [
+     "o",
+     38.6,
+     38.76
+    ],
+    [
+     "sarı",
+     38.84,
+     39.08
+    ],
+    [
+     "iltihap",
+     39.16,
+     39.56
+    ],
+    [
+     "var",
+     39.64,
+     39.8
+    ],
+    [
+     "ya?",
+     39.92,
+     40.24
+    ],
+    [
+     "İşte",
+     40.44,
+     40.76
+    ],
+    [
+     "o.",
+     40.84,
+     41.16
+    ]
+   ]
+  },
+  {
+   "id": "11",
+   "kim": "anlatici",
+   "metin": "Senin için ölen, binlerce asker.",
+   "bas": 41.71,
+   "bit": 44.75,
+   "kelimeler": [
+    [
+     "Senin",
+     41.71,
+     42.03
+    ],
+    [
+     "için",
+     42.11,
+     42.35
+    ],
+    [
+     "ölen,",
+     42.51,
+     42.91
+    ],
+    [
+     "binlerce",
+     43.31,
+     43.95
+    ],
+    [
+     "asker.",
+     44.11,
+     44.75
+    ]
+   ]
+  }
+ ]
+}

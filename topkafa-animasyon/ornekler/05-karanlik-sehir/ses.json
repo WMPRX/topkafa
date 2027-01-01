@@ -1,0 +1,538 @@
+{
+ "satirlar": [
+  {
+   "id": "1",
+   "kim": "anlatici",
+   "metin": "Kırk birinci kattasın. Asansörde. Ve ışıklar söndü.",
+   "bas": 0.25,
+   "bit": 4.81,
+   "kelimeler": [
+    [
+     "Kırk",
+     0.25,
+     0.45
+    ],
+    [
+     "birinci",
+     0.49,
+     0.81
+    ],
+    [
+     "kattasın.",
+     0.89,
+     1.61
+    ],
+    [
+     "Asansörde.",
+     1.77,
+     2.73
+    ],
+    [
+     "Ve",
+     2.97,
+     3.21
+    ],
+    [
+     "ışıklar",
+     3.61,
+     4.09
+    ],
+    [
+     "söndü.",
+     4.13,
+     4.81
+    ]
+   ]
+  },
+  {
+   "id": "2",
+   "kim": "anlatici",
+   "metin": "Yalnız sen değil. Bütün şehir.",
+   "bas": 5.13,
+   "bit": 7.77,
+   "kelimeler": [
+    [
+     "Yalnız",
+     5.13,
+     5.61
+    ],
+    [
+     "sen",
+     5.73,
+     5.85
+    ],
+    [
+     "değil.",
+     5.93,
+     6.45
+    ],
+    [
+     "Bütün",
+     6.65,
+     6.97
+    ],
+    [
+     "şehir.",
+     7.05,
+     7.77
+    ]
+   ]
+  },
+  {
+   "id": "3",
+   "kim": "cocuk",
+   "metin": "Düşer miyiz?",
+   "bas": 8.09,
+   "bit": 9.21,
+   "kelimeler": [
+    [
+     "Düşer",
+     8.09,
+     8.49
+    ],
+    [
+     "miyiz?",
+     8.57,
+     9.21
+    ]
+   ]
+  },
+  {
+   "id": "4",
+   "kim": "anlatici",
+   "metin": "Bilmiyorsun. Ama elini tutuyorsun.",
+   "bas": 9.53,
+   "bit": 12.65,
+   "kelimeler": [
+    [
+     "Bilmiyorsun.",
+     9.53,
+     10.57
+    ],
+    [
+     "Ama",
+     10.81,
+     11.05
+    ],
+    [
+     "elini",
+     11.29,
+     11.61
+    ],
+    [
+     "tutuyorsun.",
+     11.69,
+     12.65
+    ]
+   ]
+  },
+  {
+   "id": "5",
+   "kim": "anlatici",
+   "metin": "Aslında, seni tek halat tutmuyor. Altı tane var. Ve biri bile tek başına yeter.",
+   "bas": 12.97,
+   "bit": 19.29,
+   "kelimeler": [
+    [
+     "Aslında,",
+     12.97,
+     13.77
+    ],
+    [
+     "seni",
+     13.93,
+     14.17
+    ],
+    [
+     "tek",
+     14.25,
+     14.41
+    ],
+    [
+     "halat",
+     14.49,
+     14.73
+    ],
+    [
+     "tutmuyor.",
+     14.81,
+     15.57
+    ],
+    [
+     "Altı",
+     15.77,
+     16.05
+    ],
+    [
+     "tane",
+     16.09,
+     16.41
+    ],
+    [
+     "var.",
+     16.53,
+     16.73
+    ],
+    [
+     "Ve",
+     17.13,
+     17.29
+    ],
+    [
+     "biri",
+     17.45,
+     17.61
+    ],
+    [
+     "bile",
+     17.69,
+     17.93
+    ],
+    [
+     "tek",
+     18.01,
+     18.17
+    ],
+    [
+     "başına",
+     18.25,
+     18.49
+    ],
+    [
+     "yeter.",
+     18.57,
+     19.29
+    ]
+   ]
+  },
+  {
+   "id": "6",
+   "kim": "anlatici",
+   "metin": "Hepsi kopsa, frenler rayı ısırır. Bir adam bunu, halatını herkesin önünde kestirerek kanıtladı. Yıl, bin sekiz yüz elli dört.",
+   "bas": 19.61,
+   "bit": 29.05,
+   "kelimeler": [
+    [
+     "Hepsi",
+     19.61,
+     19.93
+    ],
+    [
+     "kopsa,",
+     20.01,
+     20.65
+    ],
+    [
+     "frenler",
+     20.69,
+     21.13
+    ],
+    [
+     "rayı",
+     21.21,
+     21.45
+    ],
+    [
+     "ısırır.",
+     21.53,
+     22.17
+    ],
+    [
+     "Bir",
+     22.41,
+     22.57
+    ],
+    [
+     "adam",
+     22.73,
+     22.89
+    ],
+    [
+     "bunu,",
+     23.13,
+     23.49
+    ],
+    [
+     "halatını",
+     23.61,
+     24.09
+    ],
+    [
+     "herkesin",
+     24.17,
+     24.73
+    ],
+    [
+     "önünde",
+     24.77,
+     25.05
+    ],
+    [
+     "kestirerek",
+     25.13,
+     25.77
+    ],
+    [
+     "kanıtladı.",
+     25.85,
+     26.41
+    ],
+    [
+     "Yıl,",
+     26.89,
+     27.37
+    ],
+    [
+     "bin",
+     27.45,
+     27.53
+    ],
+    [
+     "sekiz",
+     27.61,
+     27.93
+    ],
+    [
+     "yüz",
+     28.01,
+     28.17
+    ],
+    [
+     "elli",
+     28.25,
+     28.41
+    ],
+    [
+     "dört.",
+     28.49,
+     29.05
+    ]
+   ]
+  },
+  {
+   "id": "7",
+   "kim": "anlatici",
+   "metin": "Kapağı açıyorsunuz. Ve yukarıda, bu şehrin unuttuğu, bir şey var.",
+   "bas": 29.57,
+   "bit": 34.85,
+   "kelimeler": [
+    [
+     "Kapağı",
+     29.57,
+     29.97
+    ],
+    [
+     "açıyorsunuz.",
+     30.05,
+     31.01
+    ],
+    [
+     "Ve",
+     31.17,
+     31.33
+    ],
+    [
+     "yukarıda,",
+     31.41,
+     32.05
+    ],
+    [
+     "bu",
+     32.37,
+     32.45
+    ],
+    [
+     "şehrin",
+     32.53,
+     32.93
+    ],
+    [
+     "unuttuğu,",
+     33.01,
+     33.65
+    ],
+    [
+     "bir",
+     33.89,
+     34.05
+    ],
+    [
+     "şey",
+     34.09,
+     34.29
+    ],
+    [
+     "var.",
+     34.45,
+     34.85
+    ]
+   ]
+  },
+  {
+   "id": "8",
+   "kim": "anlatici",
+   "metin": "Samanyolu.",
+   "bas": 35.29,
+   "bit": 36.33,
+   "kelimeler": [
+    [
+     "Samanyolu.",
+     35.29,
+     36.33
+    ]
+   ]
+  },
+  {
+   "id": "9",
+   "kim": "anlatici",
+   "metin": "Los Angeles karardığında, insanlar gözlemevini aramıştı. Gökte, garip bir bulut var diye.",
+   "bas": 37.03,
+   "bit": 43.51,
+   "kelimeler": [
+    [
+     "Los",
+     37.03,
+     37.27
+    ],
+    [
+     "Angeles",
+     37.35,
+     37.67
+    ],
+    [
+     "karardığında,",
+     37.75,
+     38.79
+    ],
+    [
+     "insanlar",
+     38.91,
+     39.35
+    ],
+    [
+     "gözlemevini",
+     39.43,
+     40.07
+    ],
+    [
+     "aramıştı.",
+     40.19,
+     41.11
+    ],
+    [
+     "Gökte,",
+     41.15,
+     41.71
+    ],
+    [
+     "garip",
+     41.83,
+     42.15
+    ],
+    [
+     "bir",
+     42.23,
+     42.31
+    ],
+    [
+     "bulut",
+     42.39,
+     42.63
+    ],
+    [
+     "var",
+     42.71,
+     42.87
+    ],
+    [
+     "diye.",
+     42.95,
+     43.51
+    ]
+   ]
+  },
+  {
+   "id": "10",
+   "kim": "anlatici",
+   "metin": "Bir saat sonra, elektrik geldi. Kimse sevinmedi.",
+   "bas": 44.13,
+   "bit": 48.13,
+   "kelimeler": [
+    [
+     "Bir",
+     44.13,
+     44.37
+    ],
+    [
+     "saat",
+     44.45,
+     44.69
+    ],
+    [
+     "sonra,",
+     44.81,
+     45.33
+    ],
+    [
+     "elektrik",
+     45.41,
+     45.89
+    ],
+    [
+     "geldi.",
+     45.93,
+     46.77
+    ],
+    [
+     "Kimse",
+     46.85,
+     47.17
+    ],
+    [
+     "sevinmedi.",
+     47.25,
+     48.13
+    ]
+   ]
+  },
+  {
+   "id": "11",
+   "kim": "anlatici",
+   "metin": "Sen olsan, o düğmeye basar mıydın?",
+   "bas": 48.75,
+   "bit": 51.39,
+   "kelimeler": [
+    [
+     "Sen",
+     48.75,
+     48.99
+    ],
+    [
+     "olsan,",
+     49.11,
+     49.63
+    ],
+    [
+     "o",
+     49.79,
+     49.87
+    ],
+    [
+     "düğmeye",
+     49.95,
+     50.35
+    ],
+    [
+     "basar",
+     50.47,
+     50.67
+    ],
+    [
+     "mıydın?",
+     50.75,
+     51.39
+    ]
+   ]
+  }
+ ]
+}

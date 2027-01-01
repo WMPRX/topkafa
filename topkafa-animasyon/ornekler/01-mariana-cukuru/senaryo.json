@@ -1,0 +1,64 @@
+{
+ "baslik": "On bir bin metre derinde",
+ "dil": "tr",
+ "model": "eleven_v4",
+ "sesler": {
+  "anlatici": {
+   "id": "7VqWGAWwo2HMrylfKrcm",
+   "ad": "Fatih Yıldırım"
+  }
+ },
+ "satirlar": [
+  {
+   "id": "1",
+   "metin": "On bir bin metre derindesin. Ve cam, çatladı."
+  },
+  {
+   "id": "2",
+   "metin": "Dört saat önce, hiç korkmuyordun.",
+   "once": 0.25
+  },
+  {
+   "id": "3",
+   "metin": "Güneş, bin metrede senden vazgeçti."
+  },
+  {
+   "id": "4",
+   "metin": "Şu an tırnağının üstüne, bir ton su basıyor."
+  },
+  {
+   "id": "5",
+   "metin": "Köpük bir bardağı buraya indirsen, yüksük kadar kalır."
+  },
+  {
+   "id": "6",
+   "metin": "Sonra, biri cama vuruyor. Dışarıdan.",
+   "once": 0.3,
+   "sonra": 0.52,
+   "oku": "Sonra, biri cama vuruyor. Dışarııdan.",
+   "tohum": 103
+  },
+  {
+   "id": "7",
+   "metin": "Bu bir amfipod. Serçe parmağın kadar."
+  },
+  {
+   "id": "8",
+   "metin": "Seni, dokuz santim titanyum zor koruyor. Onu, hiçbir şey korumuyor."
+  },
+  {
+   "id": "9",
+   "metin": "Çünkü içinde ezilecek hava yok. Basınçla savaşmıyor. Onu, içeri almış."
+  },
+  {
+   "id": "10",
+   "metin": "El sallıyorsun. Ve on bir bin metrede, ilk defa yalnız değilsin.",
+   "once": 0.2
+  },
+  {
+   "id": "11",
+   "metin": "Peki ya çatlak? O... çay bardağındı.",
+   "once": 0.35
+  }
+ ]
+}

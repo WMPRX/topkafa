@@ -1,0 +1,67 @@
+{
+ "baslik": "Seksen bir ekmek",
+ "dil": "tr",
+ "model": "eleven_v4",
+ "sesler": {
+  "anlatici": {
+   "id": "7VqWGAWwo2HMrylfKrcm",
+   "ad": "Fatih Yıldırım"
+  },
+  "firinci": {
+   "id": "Y2T2O1csKPgWgyuKcU0a",
+   "ad": "Cavit Pancar"
+  }
+ },
+ "satirlar": [
+  {
+   "id": "1",
+   "metin": "Gökyüzü yanıyor. Ve sen, ekmek bekliyorsun."
+  },
+  {
+   "id": "2",
+   "metin": "Yıl, yetmiş dokuz. Şehir, Pompeii.",
+   "once": 0.15
+  },
+  {
+   "id": "3",
+   "metin": "Dağ, otuz üç kilometre yukarı kül fırlatıyor. Uçakların uçtuğu yerin, üç katı."
+  },
+  {
+   "id": "4",
+   "metin": "Herkes denize koşuyor. Sen, fırına. Çünkü fırıncı çıkmadı."
+  },
+  {
+   "id": "5",
+   "metin": "Kül, saatte on beş santim birikiyor. Çatılar, bunu taşımak için yapılmadı."
+  },
+  {
+   "id": "6",
+   "metin": "Ekmeklerim! Daha pişmedi!",
+   "kim": "firinci"
+  },
+  {
+   "id": "7",
+   "metin": "Seksen bir ekmek. Bırakamıyor.",
+   "tohum": 100,
+   "sonra": 0.56
+  },
+  {
+   "id": "8",
+   "metin": "Kolundan tutuyorsun. Ekmekler kalıyor."
+  },
+  {
+   "id": "9",
+   "metin": "Bin sekiz yüz yıl sonra, biri o fırını açıyor. Ve seksen bir ekmek, hâlâ içeride.",
+   "once": 0.5,
+   "oku": "Bin sekiz yüz yıl sonra, biri o fırını açıyor. Ve seksen bir ekmek, hâlâ içeri-de.",
+   "tohum": 101,
+   "sonra": 0.4
+  },
+  {
+   "id": "10",
+   "metin": "Seksen ikincisi mi? O sendeydi.",
+   "once": 0.3,
+   "tohum": 100
+  }
+ ]
+}

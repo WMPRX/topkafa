@@ -1,0 +1,71 @@
+{
+ "baslik": "Mars'ta kapı çaldı",
+ "dil": "tr",
+ "model": "eleven_v4",
+ "sesler": {
+  "anlatici": {
+   "id": "7VqWGAWwo2HMrylfKrcm",
+   "ad": "Fatih Yıldırım"
+  }
+ },
+ "satirlar": [
+  {
+   "id": "1",
+   "metin": "Mars'ta tek başınasın. Ve biri, kapıyı çaldı.",
+   "sonra": 0.7
+  },
+  {
+   "id": "2",
+   "metin": "En yakın insan, iki yüz yirmi beş milyon kilometre uzakta."
+  },
+  {
+   "id": "3",
+   "metin": "İmdat desen, sesin ışık hızıyla gider. Yine de, on iki dakika sürer."
+  },
+  {
+   "id": "4",
+   "metin": "Kasksız çıksan, dilindeki tükürük kaynar."
+  },
+  {
+   "id": "5",
+   "metin": "Kapı yine çalıyor. Üç kere.",
+   "sonra": 0.7
+  },
+  {
+   "id": "6",
+   "metin": "Açıyorsun. Hiç kimse yok. Sadece kum, ve mavi bir gün batımı."
+  },
+  {
+   "id": "7",
+   "metin": "Rüzgâr mı? Saatte yüz kilometre esiyor. Ama hava o kadar ince ki, yüzüne tüy değmiş gibi.",
+   "oku": "Rüzgyar mı? Saatte yüz kilometre esiyor. Ama hava o kadar ince ki, yüzüne tüy değmiş gibi.",
+   "tohum": 102,
+   "sonra": 0.4
+  },
+  {
+   "id": "8",
+   "metin": "Rüzgâr kapı çalamaz.",
+   "once": 0.15,
+   "tohum": 103,
+   "sonra": 0.16,
+   "oku": "Rüz-gâar kapı çalamaz."
+  },
+  {
+   "id": "9",
+   "metin": "Sonra, aşağı bakıyorsun.",
+   "once": 0.3,
+   "sonra": 0.5
+  },
+  {
+   "id": "10",
+   "metin": "Yıllar önce susan küçük bir gezgin. Pili bitmeden, kapıyı bulmuş.",
+   "tohum": 100,
+   "sonra": 0.56
+  },
+  {
+   "id": "11",
+   "metin": "Artık Mars'ta, iki kişisiniz.",
+   "once": 0.35
+  }
+ ]
+}

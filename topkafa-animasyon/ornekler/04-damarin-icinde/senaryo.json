@@ -1,0 +1,67 @@
+{
+ "baslik": "Kıymık",
+ "dil": "tr",
+ "model": "eleven_v4",
+ "sesler": {
+  "anlatici": {
+   "id": "7VqWGAWwo2HMrylfKrcm",
+   "ad": "Fatih Yıldırım"
+  }
+ },
+ "satirlar": [
+  {
+   "id": "1",
+   "metin": "Bir damarın içindesin. Ve o şey, seni yemeye geliyor.",
+   "tohum": 101
+  },
+  {
+   "id": "2",
+   "metin": "Her şey, bir kıymıkla başladı.",
+   "once": 0.3
+  },
+  {
+   "id": "3",
+   "metin": "Kanın, bütün vücudunu bir dakikada dolaşır. Sen, saniyeler önce bindin."
+  },
+  {
+   "id": "4",
+   "metin": "Bu bir alyuvar. Çekirdeğini attı. Oksijene daha çok yer açmak için.",
+   "tohum": 100,
+   "sonra": 0.64
+  },
+  {
+   "id": "5",
+   "metin": "Sonra, duvar titriyor. Akyuvar.",
+   "once": 0.2
+  },
+  {
+   "id": "6",
+   "metin": "Gözü yok. Seni görmüyor. Kokluyor."
+  },
+  {
+   "id": "7",
+   "metin": "Ve kokladığı şey... senin elinde."
+  },
+  {
+   "id": "8",
+   "metin": "Fırlatıyorsun!"
+  },
+  {
+   "id": "9",
+   "metin": "Onu yutuyor. Tek lokmada. Sonra, ölüyor.",
+   "once": 0.25
+  },
+  {
+   "id": "10",
+   "metin": "Hani parmağındaki o sarı iltihap var ya? İşte o.",
+   "once": 0.4,
+   "tohum": 100,
+   "sonra": 0.4
+  },
+  {
+   "id": "11",
+   "metin": "Senin için ölen, binlerce asker.",
+   "once": 0.15
+  }
+ ]
+}
